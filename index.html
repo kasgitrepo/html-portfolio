@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title> HTML Portfolio </title>
+        <link href="images/HTML5.webp" rel="icon">
+    </head>
+    <body>
+        <style>
+            .navigation{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: JetBrains Mono;
+                font-size: 40px;
+            }
+            h1{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: JetBrains Mono;
+                font-size: 50px;
+            }
+            table{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: JetBrains Mono;
+                font-size: 30px;
+                border-collapse: collapse;
+                padding: 5px;
+            }
+            dl{
+                font-family: JetBrains Mono;
+                font-size: 30px;
+            }
+            th, td{
+                border: solid black;
+                border-collapse: collapse;
+                padding: 5px;
+            }
+            .contact{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                font-family: JetBrains Mono;
+                font-size: 50px;
+            }
+        </style>
+        <h1>  Web-D Portfolio </h1>
+        <div>
+            <h1 class="navigation">
+            >> <a href="#experience">Experience</a>
+            >> <a href="#education">Education</a>
+            >> <a href="#skills">Skills</a>
+            >> <a href="#contact">Contact</a>>>
+            </h1>
+        </div>
+        <img style="display: block; margin: 0 auto;"
+        width="900" height="250" alt="profile" src="images/Background.jpeg">
+        <img style="display: block; margin: 0 auto;"
+        width="900" height="220" alt="quote" src="images/Bulding_success.png">
+        <p> </p>
+        <div style="border: solid black;">
+
+        <h1 id="experience"> Experience [table] </h1>
+        <table>
+            <tr>
+                <th> Company </th>
+                <th> Details </th>
+                <th> Years </th>
+            </tr>
+            <tr>
+                <td> TCS </td>
+                <td> MDM </td>
+                <td> 2 Years </td>
+            </tr>
+            <tr>
+                <td> ANZ </td>
+                <td> Banking </td>
+                <td> 3 Years </td>
+            </tr>
+            <tr>
+                <td> Twilio </td>
+                <td> FDE </td>
+                <td> 5 Years </td>
+            </tr>
+        </table>
+        </div>
+        <p> </p>
+        <div style="border: solid black;">
+            <h1 id="education"> Education [description_list]</h1>
+            <dl>
+                <dt style="font-weight: Bold"> University
+                    <dd> Krishna College of Arts and Science </dd>
+                </dt>
+                <dt style="font-weight: Bold"> Degree
+                    <dd> MCA </dd>
+                </dt>
+            </dl>
+        </div>
+        <p> </p>
+        <div style="border: solid black;">
+
+            <h1 id="skills"> Skills [ordered_list] </h1>
+        <ol type="1">
+            <li> HTML </li>
+            <li> CSS </li>
+            <li> JavaScript
+                <ol type="i">
+                <li> DOM </li>
+                <li> DOM2 </li>
+                <li> DOM3 </li>
+                </ol>
+            </li>
+        </ol>
+        </div>
+        <p> </p>
+        <div class="contact">
+            <img style="display: block; margin: 0 auto;" width="300" height="300" alt="profile" src="images/contact.png">
+            <h1> Reach Me </h1>
+            <a href="mailto:karthikofficialid@gmail.com" alt="email"> karthikofficialid@gmail.com
+            <h1> +91 9894228945 </h1>
+        </div>
+    </body>
+</html>
